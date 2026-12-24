@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c11,100:016EEA&height=120&section=header" width="100%" alt="">
+
 ```
 _______/\\\\\_______/\\\\____________/\\\\_____/\\\\\\\\\_______/\\\\\\\\\_____        
  _____/\\\///\\\____\/\\\\\\________/\\\\\\___/\\\\\\\\\\\\\___/\\\///////\\\___       
@@ -29,18 +31,77 @@ _______/\\\\\_______/\\\\____________/\\\\_____/\\\\\\\\\_______/\\\\\\\\\_____
 
 <br clear="right"/>
 
-## Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0c11,50:016EEA,100:0b0c11&height=2" width="100%" alt="">
 
-<img src="https://skillicons.dev/icons?i=ts,react,nodejs,nextjs,postgres,redis,tailwind,aws,cloudflare,py,rust,flutter,vite,docker,git&perline=15" alt="Tech stack icons">
+## 🔥 Featured Projects
 
-## GitHub Stats
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ android-oem-bridge</h3>
+      <p>Android NativeBridge that runs ARM64 on x86_64</p>
+      <p><code>Rust</code> <code>C</code> <code>Android</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Kzle</h3>
+      <p>AI learning platform</p>
+      <p><code>Next.js 15</code> <code>AI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>🚗 CarXpert</h3></td>
+    <td valign="top"><h3>🃏 FlashcardAI</h3></td>
+  </tr>
+</table>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=github_dark" alt="GitHub stats"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=github_dark" alt="Top languages">
+<details>
+<summary><b>💻 whoami</b></summary>
 
-## Visitor Count
+```console
+$ whoami
+omar abd al-hakim
+$ cat role.txt
+full stack developer · ai agents
+$ ls ~/projects
+android-oem-bridge    carxpert
+kzle                  flashcardai
+```
 
-<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=flat-square&color=016EEA" alt="Visitor count">
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0c11,50:016EEA,100:0b0c11&height=2" width="100%" alt="">
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,nextjs,postgres,redis,tailwind,aws,cloudflare,py,rust,flutter,vite,docker,git&perline=8" alt="TypeScript, React, Node.js, Next.js, PostgreSQL, Redis, Tailwind CSS, AWS, Cloudflare, Python, Rust, Flutter, Vite, Docker, Git">
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0c11,50:016EEA,100:0b0c11&height=2" width="100%" alt="">
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" alt="Contribution streak">
+</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/snake.svg" alt="Snake eating my contributions">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=flat-square&color=016EEA&label=Visitors" alt="Visitor count">
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?center=true&vCenter=true&color=016EEA&width=600&lines=This+page+is+best+viewed+in+dark+mode.;Hope+you+enjoy!;Now+back+to+coding" alt="Hope you enjoy">
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c11,100:016EEA&height=100&section=footer" width="100%" alt="">
