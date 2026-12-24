@@ -25,8 +25,8 @@ _______/\\\\\_______/\\\\____________/\\\\_____/\\\\\\\\\_______/\\\\\\\\\_____
 
 <p>
   <a href="https://m7x.online"><img src="https://img.shields.io/badge/m7x.online-222?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://devpost.com/YOUR-DEVPOST"><img src="https://img.shields.io/badge/Devpost-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a>
+  <a href="https://www.linkedin.com/in/omarabdhkem"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://devpost.com/omarabdhkem"><img src="https://img.shields.io/badge/Devpost-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a>
 </p>
 
 <br clear="right"/>
@@ -86,18 +86,18 @@ kzle                  flashcardai
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" alt="Contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=omarabdhkem&theme=tokyonight&hide_border=true" alt="Contribution streak">
 </p>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=omarabdhkem&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/snake.svg" alt="Snake eating my contributions">
+  <img src="https://raw.githubusercontent.com/omarabdhkem/omarabdhkem/output/snake.svg" alt="Snake eating my contributions">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=flat-square&color=016EEA&label=Visitors" alt="Visitor count">
+  <img src="https://komarev.com/ghpvc/?username=omarabdhkem&style=flat-square&color=016EEA&label=Visitors" alt="Visitor count">
 </p>
 
 <p align="center">
