@@ -82,13 +82,12 @@ kzle                  flashcardai
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarabdhkem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarabdhkem&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=omarabdhkem&theme=tokyonight&hide_border=true" alt="Contribution streak">
 </p>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omarabdhkem&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
 
 ## 🐍 Contribution Snake
 
