@@ -105,8 +105,8 @@ kzle      kemu
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarabdhkem&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarabdhkem&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="165" src="https://raw.githubusercontent.com/omarabdhkem/omarabdhkem/main/assets/stats.svg" alt="GitHub stats">
+  <img height="165" src="https://raw.githubusercontent.com/omarabdhkem/omarabdhkem/main/assets/top-langs.svg" alt="Top languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=omarabdhkem&theme=tokyonight&hide_border=true" alt="Contribution streak">
