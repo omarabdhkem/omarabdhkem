@@ -16,8 +16,10 @@ __/\\\\____________/\\\\__/\\\\\\\\\\\\\\\__/\\\_______/\\\_
 <br/>
 <img src="https://readme-typing-svg.demolab.com/?color=016EEA&size=18&width=300&height=30&vCenter=true&lines=Omar+Abd+Al-Hakim;Full+Stack+Developer;AI+Agents" alt="Omar Abd Al-Hakim, Full Stack Developer, AI Agents" />
 <ul>
-  <li>🚀 Building <code>android-oem-bridge</code>, an Android NativeBridge in Rust and C that runs ARM64 on x86_64</li>
-  <li>🧠 Also building <code>Kzle</code>, an AI learning platform on Next.js 15</li>
+  <li>🚀 Building <code>Barzek</code>, an AArch64 to x86_64 binary translation engine in Rust. <code>v1.0.0</code> tagged, alpha in its own README</li>
+  <li>🧱 Also building <code>Maabar</code>, an AArch64 user-mode emulator on top of Barzek. Milestone 1: it loads an ARM64 ELF and runs it</li>
+  <li>🔧 My <code>ppoll</code> patch to <code>losfair/kemu</code> is open upstream as <a href="https://github.com/losfair/kemu/pull/12">PR #12</a></li>
+  <li>🧠 <code>Kzle</code> is in design, not in code: 57 documents, no app yet</li>
   <li>💬 Ask me about React, Node.js, or wiring AI agents into a real product</li>
   <li>▶️ I explain what I build on YouTube when I get a minute</li>
   <li>📍 Based in Egypt, working remotely with teams anywhere</li>
@@ -38,19 +40,39 @@ __/\\\\____________/\\\\__/\\\\\\\\\\\\\\\__/\\\_______/\\\_
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ android-oem-bridge</h3>
-      <p>Android NativeBridge that runs ARM64 on x86_64</p>
-      <p><code>Rust</code> <code>C</code> <code>Android</code></p>
+      <h3><a href="https://github.com/omarabdhkem/Barzek">⚙️ Barzek</a></h3>
+      <p>AArch64 to x86_64 binary translation engine: a subset of ARM64 lowered to x86_64 and run, checked against a reference interpreter and against <code>qemu-aarch64</code></p>
+      <p><code>Rust</code> <code>AArch64</code> <code>x86_64</code> <code>v1.0.0</code> <code>alpha</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Kzle</h3>
-      <p>AI learning platform</p>
-      <p><code>Next.js 15</code> <code>AI</code></p>
+      <h3><a href="https://github.com/omarabdhkem/Maabar">🧱 Maabar</a></h3>
+      <p>AArch64 user-mode emulator on top of Barzek: guest ELF loader, address space, execution loop, guest state at every boundary. Milestone 1, no syscalls yet</p>
+      <p><code>Rust</code> <code>Emulator</code></p>
     </td>
   </tr>
   <tr>
-    <td valign="top"><h3>🚗 CarXpert</h3></td>
-    <td valign="top"><h3>🃏 FlashcardAI</h3></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/omarabdhkem/CarXpert">🚗 CarXpert</a></h3>
+      <p>Car marketplace: React client, Express API, Postgres through Drizzle. Listings, favourites, comparisons, dealer and maintenance shops, auth</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>Postgres</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/omarabdhkem/FlashCardAI">🃏 FlashcardAI</a></h3>
+      <p>Study sets from PDFs and images, flashcards and chat through Gemini. React client, Express API, Supabase Postgres</p>
+      <p><code>TypeScript</code> <code>Gemini</code> <code>Supabase</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/omarabdhkem/kzle-docs">🧠 Kzle</a></h3>
+      <p>AI learning workspace, in design: 57 documents of product, architecture and API written before any code</p>
+      <p><code>Docs</code> <code>In design</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/losfair/kemu/pull/12">🔧 kemu #12</a></h3>
+      <p>Upstream PR to losfair/kemu: forward <code>ppoll</code> to the host so statically linked aarch64 Rust binaries get past startup</p>
+      <p><code>Upstream</code> <code>Rust</code> <code>Open</code></p>
+    </td>
   </tr>
 </table>
 
@@ -63,8 +85,9 @@ omar abd al-hakim
 $ cat role.txt
 full stack developer · ai agents
 $ ls ~/projects
-android-oem-bridge    carxpert
-kzle                  flashcardai
+barzek    maabar
+carxpert  flashcardai
+kzle      kemu
 ```
 
 </details>
