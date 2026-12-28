@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Most used languages">
+<rect x="0.5" y="0.5" rx="4.5" width="494" height="194" fill="#1a1b27"/>
+<g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif">
+<text x="247" y="35" text-anchor="middle" fill="#70a5fd" font-size="18" font-weight="600">Most Used Languages</text>
+<circle cx="32" cy="67" r="5" fill="#3178c6"/>
+<text x="46" y="72" fill="#38bdae" font-size="14">TypeScript</text>
+<text x="467" y="72" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">51.19%</text>
+<circle cx="32" cy="89" r="5" fill="#dea584"/>
+<text x="46" y="94" fill="#38bdae" font-size="14">Rust</text>
+<text x="467" y="94" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">33.06%</text>
+<circle cx="32" cy="111" r="5" fill="#e34c26"/>
+<text x="46" y="116" fill="#38bdae" font-size="14">HTML</text>
+<text x="467" y="116" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">8.63%</text>
+<circle cx="32" cy="133" r="5" fill="#3572A5"/>
+<text x="46" y="138" fill="#38bdae" font-size="14">Python</text>
+<text x="467" y="138" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">5.57%</text>
+<circle cx="32" cy="155" r="5" fill="#663399"/>
+<text x="46" y="160" fill="#38bdae" font-size="14">CSS</text>
+<text x="467" y="160" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">0.72%</text>
+<circle cx="32" cy="177" r="5" fill="#555555"/>
+<text x="46" y="182" fill="#38bdae" font-size="14">C</text>
+<text x="467" y="182" text-anchor="end" fill="#38bdae" font-size="14" font-weight="600">0.32%</text>
+</g>
+</svg>
