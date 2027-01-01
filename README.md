@@ -17,7 +17,7 @@ __/\\\\____________/\\\\__/\\\\\\\\\\\\\\\__/\\\_______/\\\_
 <img src="https://readme-typing-svg.demolab.com/?color=016EEA&size=18&width=300&height=30&vCenter=true&lines=Omar+Abd+Al-Hakim;Full+Stack+Developer;AI+Agents" alt="Omar Abd Al-Hakim, Full Stack Developer, AI Agents" />
 <ul>
   <li>🚀 Building <code>Barzek</code>, an AArch64 to x86_64 binary translation engine in Rust. <code>v1.0.0</code> tagged, alpha in its own README</li>
-  <li>🧱 Also building <code>Maabar</code>, an AArch64 user-mode emulator on top of Barzek. Milestone 1: it loads an ARM64 ELF and runs it</li>
+  <li>🧱 Also building <code>Maabar</code>, an AArch64 user-mode emulator on top of Barzek. Milestone 8: it loads an ARM64 ELF, maps the address space, and answers write and exit through the syscall boundary</li>
   <li>🔧 My <code>ppoll</code> patch to <code>losfair/kemu</code> is open upstream as <a href="https://github.com/losfair/kemu/pull/12">PR #12</a></li>
   <li>🧠 <code>Kzle</code> is in design, not in code: 57 documents, no app yet</li>
   <li>💬 Ask me about React, Node.js, or wiring AI agents into a real product</li>
@@ -46,7 +46,7 @@ __/\\\\____________/\\\\__/\\\\\\\\\\\\\\\__/\\\_______/\\\_
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/omarabdhkem/Maabar">🧱 Maabar</a></h3>
-      <p>AArch64 user-mode emulator on top of Barzek: guest ELF loader, address space, execution loop, guest state at every boundary. Milestone 1, no syscalls yet</p>
+      <p>AArch64 user-mode emulator on top of Barzek: guest ELF loader, address space, execution loop, guest state at every boundary. Milestone 8: the static musl image now reaches __libc_start_main</p>
       <p><code>Rust</code> <code>Emulator</code></p>
     </td>
   </tr>
